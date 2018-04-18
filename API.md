@@ -1,5 +1,3 @@
-## API
-
 Per POST-Request an die api.php können Nachrichten erstellt und gelesen werden.
 Dazu muss als Payload ein JSON-Objekt übergeben werden.
 
