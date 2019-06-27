@@ -23,5 +23,7 @@ Andernfalls können die Textdateien, welche die Nachricht verschlüsselt enthalt
 ## Voraussetzungen
 
 Dieses Tool benötigt das php Module ```mcrypt``` und ```json``` 
+
 In Ubuntu-like Linux you can do this:
+
 ```apt install apache2 php php-mcrypt php-json```
