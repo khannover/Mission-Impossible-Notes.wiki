@@ -9,7 +9,7 @@ __Request:__
   {
     "action": "create",
     "message": "hello world",
-    "mail": "someone@gmail.com"}
+    "mail": "someone@gmail.com"
   }
 ```
 
